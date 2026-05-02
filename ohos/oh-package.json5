@@ -1,0 +1,9 @@
+{
+  "name": "flutter_tts",
+  "version": "1.0.0",
+  "description": "A flutter plugin for Text to Speech on HarmonyOS.",
+  "main": "index.ets",
+  "author": "",
+  "license": "Apache-2.0",
+  "dependencies": {}
+}
